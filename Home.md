@@ -11,4 +11,6 @@ Welcome to the GramDispatch wiki!
 4. User will print labels for each boxes, labels are used as an ID.
 5. Once finished collecting and packing, user will upload the saved products tracking file to the database.
 
+[Connect Android App to Database](https://github.com/hellcy/GramDispatch/wiki/Connect-Android-App-to-Database)
+
  
