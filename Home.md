@@ -6,11 +6,11 @@ Welcome to the GramDispatch wiki!
 
 * Some of the features include:
 1. Get job order details
-2. User can tick products they have been collected so far, and save it in a temporary file.
-3. User will move the products into many boxes and specify which products are in which boxes. Then measure the weight of each box.
-4. User will print labels for each boxes, labels are used as an ID.
-5. Once finished collecting and packing, user will upload the saved products tracking file to the database.
+2. Picking stage: User can tick products they have been collected so far, and save it in a temporary file in the device. If they stopped picking, they can access to the file and get the data and resume their work at a later time.
+3. Packing stage: User will move the products into many boxes and specify which products are in which boxes. Then measure the weight of each box, and print out a label for each packing box which is used as an ID.
+4. Loading stage: Customer will come to here to load the box. We need to keep track of what we have loaded.
+5. At each stage: user can save the progress to the file saved locally and upload the saved products tracking file to the database where there is internet connection.
 
-[Connect Android App to Database](https://github.com/hellcy/GramDispatch/wiki/Connect-Android-App-to-Database)
+* [Connect Android App to Database](https://github.com/hellcy/GramDispatch/wiki/Connect-Android-App-to-Database)
 
  
