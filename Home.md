@@ -1,6 +1,9 @@
 Welcome to the GramDispatch wiki!
 
 * This Android app is used to track the products collected for each job order.
+* Development IDE: Android Studio
+* API development IDE: Visual Studio
+* Testing tool: Postman
 
 * Normally, when a order is finished, products will be transferred to the warehouse waiting to be collected. Once the customer is here to pick up the products, we need to let someone to go to the warehouse with a product checklist and pickup the correct products. We used to print the order out and now we want to make an Android app so we can check the order details using the app.
 
