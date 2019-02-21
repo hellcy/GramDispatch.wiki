@@ -8,6 +8,8 @@
 
 * When web service return data to client, it can use data converter to parse out the response data by the data format ( json, xml etc) and return related java object list.
 
-* When you access to the certain URL, the api controller will be called and returns a JSON file with the requested data. Then on the Android side, Retrofit is a third party library that can help me to serialize data. I use it to grab and post data with the database.
+* GET request: When you access to the certain URL, the api controller will be called and returns a JSON file with the requested data. Then on the Android side, Retrofit is a third party library that can help me to serialize data. I use it to grab and post data with the database.
+
+* POST request: similar to GET, on Android side, Retrofit will send JSON data to a certain URL, the JSON data will be included in the URL's body in raw JSON format. Then, the controller should have a POST api to receive the JSON data, taking a JObject as a parameter. Deserilize it using JSONSerilizer.
 
 [Back Home](https://github.com/hellcy/GramDispatch/wiki)
